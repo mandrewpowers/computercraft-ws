@@ -2,6 +2,8 @@
 
 An application for hosting [ComputerCraft](https://tweaked.cc/) code from your own computer without having to rely on PasteBin.
 
+![Screenshot of an instance setup in progress.](example-instance.png)
+
 # Why
 
 I wanted an application to host my various ComputerCraft scripts with a straight forward interface and mininal setup.
@@ -12,11 +14,10 @@ After years of on-and-off development I'm not too sure if I ever achived everyth
 
 ## Note(s)
 
-Implemented using `System.Net.HttpListener` before I knew of its limitations.
-
-I would like to update this to .NET 8 and utilize ASP.NET's Minimal API sometime in the future.
-
-_Also, sorry for the lack of documentation on the protocol / `ws-monitor` commands!_
+- This is an older project and I have not reorganized things in quite some time
+- Implemented using `System.Net.HttpListener` before I knew of its limitations
+- Runs on .NET Framework 4.x
+- Lack of documentation for the protocol and `ws-monitor` commands
 
 # Current and planned features
 
